@@ -144,6 +144,10 @@
           "description": "MiniMax M3"
         },
         {
+          "id": "MiniMax-M3.1-Flash",
+          "description": "MiniMax M3.1 Flash"
+        },
+        {
           "id": "MiniMax-M2.7",
           "description": "MiniMax M2.7"
         },
@@ -203,6 +207,10 @@
         {
           "id": "MiniMax-M3",
           "description": "MiniMax M3"
+        },
+        {
+          "id": "MiniMax-M3.1-Flash",
+          "description": "MiniMax M3.1 Flash"
         },
         {
           "id": "MiniMax-M2.7",
